@@ -1,4 +1,5 @@
 // Mega-bot for randomized search: snipe + momentum + reversion + alpha + completion sleeves.
+// v2 (ronde-25): tuned DEFAULTS from climb3 search — probe/add/cap sizing, maxRev 2.
 // hello / batch / orders / slot protocol. Deterministic given params.
 import type { Batch, BotState, OrderInput, Pubkey } from './vendor/makefun-bot.ts';
 
